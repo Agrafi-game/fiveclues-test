@@ -62,3 +62,5 @@ Five Clues is an Arabic party trivia game played in the browser (no app install)
 - [سياسة الخصوصية](https://fiveclues.net/privacy)
 - [الإلغاء والاسترجاع](https://fiveclues.net/refund)
 - التواصل: support@fiveclues.net
+- انستقرام: https://www.instagram.com/five5clues/
+- تيك توك: https://www.tiktok.com/@five5clues
